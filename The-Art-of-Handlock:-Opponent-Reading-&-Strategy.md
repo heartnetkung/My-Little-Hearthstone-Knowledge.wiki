@@ -11,3 +11,22 @@ Secondly, the tempo swing.
 Finally, the surprise card.
 
 ## About this guide
+
+## Prerequisite
+
+## Many Variations of Handlock
+
+## General Winning Strategy
+
+## Reading Your Opponent
+
+## Match ups
+- Druid
+- Hunter
+- Mage
+- Paladin
+- Priest
+- Rogue
+- Shaman
+- Warlock
+- Warrior
