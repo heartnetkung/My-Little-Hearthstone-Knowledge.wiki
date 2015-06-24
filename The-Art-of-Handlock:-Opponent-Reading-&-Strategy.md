@@ -31,6 +31,14 @@ Finally, the strategy and counter strategy (surprise card).
 
 ## General Mindset of a Handlock Player
 
+##### 1. Mulligan
+
+##### 2. Macro
+
+##### 3. Winning Strategy
+
+##### 4. Selecting the Best Move for that turn
+
 ## General Winning Strategy
 
 ## Reading Your Opponent
