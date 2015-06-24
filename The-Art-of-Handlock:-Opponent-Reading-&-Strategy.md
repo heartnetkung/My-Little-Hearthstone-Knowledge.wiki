@@ -4,8 +4,10 @@ Handlock has been around Hearthstone since the early days and is one of the few 
 
 <img src="http://i292.photobucket.com/albums/mm35/heartnetkung/hearthstone_kolento_HD.jpg" align="right" width="150">
 
-Firstly, the Warlock's hero power is exceptional for the control deck. You can always have card advantage against any deck with various play choices every turn.
+Firstly, the Warlock's hero power is exceptional for the control decks. You can always have card advantage against any deck with various play choices every turn. Especially for Handlock, in which usually doing tap-pass until turn 4, have at least 9 cards in the hand before making the first move. This advantage is HUGE. You draw one-third of your deck and have a good chance (with the correct mulligan) to draw anything good for the match up. Even Kolento, one of the best Hearthstone pro, said once in his stream commenting Lifecoach's deck "".
 
 Secondly, the tempo swing.
 
-## Traits of Handlock
+Finally, the surprise card.
+
+## About this guide
