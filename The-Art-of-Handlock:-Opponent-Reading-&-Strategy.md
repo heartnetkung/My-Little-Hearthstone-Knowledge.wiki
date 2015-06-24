@@ -53,11 +53,12 @@ One way to view a macro decision in Hearthstone is to ask yourself **_'How do I 
 1. You see some cards that aren't expected to be in the deck. Like Leper Gnome in what you thought to be mid range paladin or Baron Rivendare in Shaman.
 * Your opponent passes multiple turns without doing anything. This case means your opponent can be a weird combo deck like Velen Priest collecting 2 mind blast for surprise lethal. Or your opponent might be a mill/fatigue deck.
 * Your opponent go all in. Like your opponent swipe your face for no reason or dropping all minions from his hand without playing around mass AOE.
+* Your opponent playing Emperor Thaurissan with a lot of cards in hand and your opponent is a bursty deck like Rogue or Druid. You might want kill the Emperor and switch to Supreme Defense to deplete all his discounted cards first.
 
 ##### 1. Board Control + Hand Depletion
-_Example Match ups: Mid-range Paladin, Combo Druid_
+_Example Match ups: Mid-range Paladin, Combo Druid, Control Shaman_
 
-This strategy **always** prioritize board control over face damage. Even your giant must attack 1/1 silver hand recruit. The idea is that when your opponent runs out of hand/board you'll win 100% anyway, so don't take the risk. Who knows what could happen. 1/1 silver hand recruit might get Blessing of King and True Silver Champion for 8 damage surprise lethal or get Equality and trade with your giant. This strategy works against deck without multiple draw engine. One addition note about this strategy is to try to save Dark Bomb for Piloted Shredder since it can deal heavy damage to giants. 
+This strategy **always** prioritize board control over face damage. Even your giant must attack 1/1 silver hand recruit. The idea is that when your opponent runs out of hand/board you'll win 100% anyway, so don't take the risk. Who knows what could happen. 1/1 silver hand recruit might get Blessing of King and True Silver Champion for 8 damage surprise lethal or get Equality and trade with your giant. This strategy works against deck without multiple draw engine. One addition note about this strategy is to be careful in trading Piloted Shredder since it can deal heavy damage to giants (let's say 2 drops are typically 3-2 meaning 1 Shredder can deal 7 damage to giant). 
 
 ##### 2. Cards Counting
 
