@@ -19,7 +19,9 @@ Finally, the strategy and counter strategy (surprise card).
 
 ## Prerequisite
 - You need to win at least 50 games in ladder at rank 5 or higher.
-- You need to know the basics of reading your opponent's mulligan. You can read them here.[part 1](http://2p.com/22781780_1/Tips-on-How-to-Improve-your-Skill-Part-1---Basics-by-mYi-FaKe.htm) [part 2](http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm) 
+- You need to know the basics of reading your opponent's mulligan. You can read them here. 
+  - [part 1](http://2p.com/22781780_1/Tips-on-How-to-Improve-your-Skill-Part-1---Basics-by-mYi-FaKe.htm) 
+  - [part 2](http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm) 
 
 ## General Mindset of a Handlock Player
 
