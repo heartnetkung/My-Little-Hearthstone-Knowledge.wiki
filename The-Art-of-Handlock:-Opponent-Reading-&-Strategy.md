@@ -4,14 +4,14 @@ Handlock has been around Hearthstone since the early days and is one of the few 
 
 <img src="http://i292.photobucket.com/albums/mm35/heartnetkung/hearthstone_kolento_HD.png" align="right" width="150">
 
-#### Warlock's Hero Power
+##### 1. Warlock's Hero Power
 Firstly, the Warlock's hero power is exceptional for control decks. You can always have card advantage against any deck. This is especially true for Handlock, which usually does tap-pass until turn 4, has at least 9 cards in the hand before making its first move. This advantage is HUGE. You draw one-third of your deck and have a good chance (with the correct mulligan) to draw anything good for the match up. Let's have a quick calculation to illustrate the likelihood of getting good cards, let's say you go first and have 2 copies of BGH in your deck what are the chances of getting a BGH by turn 4 (ignoring the mulligan)? The answer is `9/30+9/30-81/900 = 51%` comparing to other decks with 2 BGH of `41%` (which is not possible since other decks can afford only 1 tech card so their chance become `23%`). So the typical Handlock turn would involve many choices to make and with this many choices you can play around many cards with a single move and draw specific counter cards consistently. Also, making a lot of decisions mean this deck is hard to play and rewarding for experienced players. Let me end this paragraph with Kolento, one of the best Hearthstone pro, quote in his stream commenting Lifecoach's mid-range Warlock deck 
 > _"Now that you think about it. You can make a control deck with any given list and it'll be consistent given the warlock hero power"._
 
-#### Tempo Swing Cards
+##### 2. Tempo Swing Cards
 Secondly, the tempo swing cards. Handlock has a number of absurdly powerful cards when played in the correct situation. Twilight Drake, Mountain Giant, and Molten Giant have so much stat given their mana cost. Lord Jaraxxus, Malganis, Ragnaros, and Loatheb provide unique effects that can turn losing games into winning games on their own. Sylvanas, Shadow Flame, Power Overwhelming, Sunfury Protector, Defender of Argus, Ancient Watcher, and Emperor Thaurissan are powerful combos that can swing the tempo into your flavor. However, most of the cards mentioned are somewhat _conditionally_ powerful. This statement is both the pro and con of Handlock depending on situation and match up. If Handlock can get the tempo swing and take control of the board, it usually wins because you have both the tempo and card advantage. If a card cannot realize its full potential, you might need to play it anyway to buy some time to fulfill condition for other cards. The player needs experience to know card interactions, strategies, and the ability to predict opponent's hand to successfully play Handlock. Despite all the hardship playing this deck, the reward for perfect execution of Handlock usually results in winning tournament or hitting high legends.
 
-#### Strategy
+##### 3. Strategy
 Finally, the strategy and counter strategy (surprise card).
 
 ## About this guide
