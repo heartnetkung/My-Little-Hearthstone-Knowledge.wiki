@@ -23,9 +23,7 @@ Finally, the strategy and counter strategy (surprise card).
   - [part 1](http://2p.com/22781780_1/Tips-on-How-to-Improve-your-Skill-Part-1---Basics-by-mYi-FaKe.htm) 
   - [part 2](http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm)
 - You need some kind of tracker to track your opponent's hand. Some thing like the image below. If you don't have something like this, you can download it [here](https://github.com/Epix37/Hearthstone-Deck-Tracker)
-```
 ![](http://i292.photobucket.com/albums/mm35/heartnetkung/J-dYTJQ3mNA.png)
-```
 
 ## General Mindset of a Handlock Player
 
