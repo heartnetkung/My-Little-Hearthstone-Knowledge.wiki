@@ -15,9 +15,11 @@ Finally, the strategy and counter strategy (surprise card).
 - This guide is considered advanced. There are many topics readers should be familiar with and some experienced with Handlock. For more info, see the prerequisite section. 
 - This guide will not specify a particular deck list as there are many recommended deck list for various occasions from tournament to ladder.
 - If you disagree with anything written here, PM me for further discussion. There would be personal comments and personal play style involved here and there.
-- I'm a Handlock geek. I've been playing Handlock for more than 1,500 games in 100+ different flavors. At some point, I even play annoy-o-tron or Felguard (and even got 2nd place in a tournament with it lol). So opinions might be biased (a bit). For reference, I watch LifeCoach's stream a lot and I'm more biased for his play style.
+- I'm a Handlock geek. I've been playing Handlock for more than 1,500 games in 100+ different flavors. At some point, I even play Annoy-o-tron or Felguard (and even got 2nd place in a tournament with it lol). So opinions might be biased (a bit). For reference, I watch LifeCoach's stream a lot and I'm more biased for his play style.
 
 ## Prerequisite
+- You need to win at least 50 games in ladder at rank 5 or higher.
+- You need to know the basics of reading your opponent's mulligan. You can read them here.[http://2p.com/22781780_1/Tips-on-How-to-Improve-your-Skill-Part-1---Basics-by-mYi-FaKe.htm](part 1) [http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm](part 2) 
 
 ## General Mindset of a Handlock Player
 
