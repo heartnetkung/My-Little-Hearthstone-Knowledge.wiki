@@ -12,7 +12,7 @@ Secondly, the tempo swing cards. Handlock has a number of absurdly powerful card
 Finally, the strategy and counter strategy (surprise card).
 
 ## About this guide
-- This guide is considered advanced. There are many topics readers should be familiar with and some experienced with Handlock. For more info, see the prerequisite section. 
+- This guide is considered advanced. There are many topics readers should be familiar with and some experience with Handlock. For more info, see the prerequisite section. 
 - This guide will not specify a particular deck list as there are many recommended deck list for various occasions from tournament to ladder.
 - If you disagree with anything written here, PM me for further discussion. There would be personal comments and personal play style involved here and there.
 - I'm a Handlock geek. I've been playing Handlock for more than 1,500 games in 100+ different flavors. At some point, I even play Annoy-o-tron or Felguard (and even got 2nd place in a tournament with it lol). So opinions might be biased (a bit). For reference, I watch LifeCoach's stream a lot and I'm more biased for his play style.
