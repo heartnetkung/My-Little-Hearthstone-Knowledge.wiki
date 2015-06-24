@@ -18,10 +18,14 @@ Finally, the strategy and counter strategy (surprise card).
 - I'm a Handlock geek. I've been playing Handlock for more than 1,500 games in 100+ different flavors. At some point, I even play Annoy-o-tron or Felguard (and even got 2nd place in a tournament with it lol). So opinions might be biased (a bit). For reference, I watch LifeCoach's stream a lot and I'm more biased for his play style.
 
 ## Prerequisite
-- You need to win at least 50 games in ladder at rank 5 or higher.
-- You need to know the basics of reading your opponent's mulligan. You can read them here. 
+- You need to win at least 30 games in ladder at rank 5 or higher.
+- You need to know the basics of reading your opponent's mulligan. (The importance of mulliganing after your opponent, guessing the opponent's starting hand, and such) You can read them here. 
   - [part 1](http://2p.com/22781780_1/Tips-on-How-to-Improve-your-Skill-Part-1---Basics-by-mYi-FaKe.htm) 
-  - [part 2](http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm) 
+  - [part 2](http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm)
+- You need some kind of tracker to track your opponent's hand. Some thing like the image below. If you don't have something like this, you can download it [here](https://github.com/Epix37/Hearthstone-Deck-Tracker)
+```
+![](http://i292.photobucket.com/albums/mm35/heartnetkung/J-dYTJQ3mNA.png)
+```
 
 ## General Mindset of a Handlock Player
 
