@@ -19,7 +19,7 @@ Finally, the strategy and counter strategy (surprise card).
 
 ## Prerequisite
 - You need to win at least 30 games with handlock in ladder at rank 5 or higher.
-- You need to know the basics of reading your opponent's mulligan. (The importance of mulliganing after your opponent, guessing the opponent's starting hand, and such) You can read them here. 
+- You need to know the basics of reading your opponent's mulligan. (The importance of mulliganing after your opponent, guessing the opponent's starting hand, guessing Zoo or Handlock from your opponent's mulligan, and such) You can read them here. 
   - [part 1](http://2p.com/22781780_1/Tips-on-How-to-Improve-your-Skill-Part-1---Basics-by-mYi-FaKe.htm) 
   - [part 2](http://2p.com/23529336_1/Tips-on-How-to-Improve-your-Skill-Part-2---Advanced-by-mYi-FaKe.htm)
 - You need to understand the importance of improving your win rate. Getting to 67% win rate from 62% can take months of practice.
