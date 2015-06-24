@@ -56,7 +56,8 @@ One way to view a macro decision in Hearthstone is to ask yourself **_'How do I 
 
 ##### 1. Board Control + Hand Depletion
 _Example Match ups: Mid-range Paladin, Combo Druid_
-This strategy prioritize board control over face damage **always.** Even your giant must attack 1/1 silver hand recruit.
+
+This strategy **always** prioritize board control over face damage. Even your giant must attack 1/1 silver hand recruit. The idea is that when your opponent runs out of hand/board you'll win 100% anyway, so don't take the risk. Who knows what could happen. 1/1 silver hand recruit might get Blessing of King and True Silver Champion for 8 damage surprise lethal or get Equality and trade with your giant. This strategy works against deck without multiple draw engine. One addition note about this strategy is to try to save Dark Bomb for Piloted Shredder since it can deal heavy damage to giants. 
 
 ##### 2. Cards Counting
 
@@ -65,6 +66,8 @@ This strategy prioritize board control over face damage **always.** Even your gi
 ##### 4. Clean Shot
 
 ##### 5. Supreme Defense
+
+##### 6. Desperate YOLO
 
 ## Reading Your Opponent
 ##### 1. How Good is My Opponent?
