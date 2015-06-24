@@ -33,11 +33,11 @@ Finally, the strategy and counter strategy (surprise card).
 
 ##### 1. Mulligan
 
-##### 2. Macro
+##### 2. Macro Decision
 
 ##### 3. Winning Strategy
 
-##### 4. Selecting the Best Move for that turn
+##### 4. Micro Decision
 
 ## General Winning Strategy
 
