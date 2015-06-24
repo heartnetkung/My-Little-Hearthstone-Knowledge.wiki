@@ -39,6 +39,8 @@ Finally, the strategy and counter strategy (surprise card).
 
 ##### 4. Micro Decision
 
+##### 5. Emperor Thaurissan
+
 ## General Winning Strategy
 
 ## Reading Your Opponent
