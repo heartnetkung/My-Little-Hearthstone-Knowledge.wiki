@@ -48,10 +48,10 @@ Now that we mention many strategies in playing Handlock. There are also strategi
 ##### 6. Card Utilization
 
 ## General Winning Strategy
-One way to view a macro decision in Hearthstone is to ask yourself _'How do I usually win this match up?'_ and then correlate all your moves across multiple turns for this ultimate goal. In this section, I'll list all possible strategies I used for you to select. The strategy selection depends on the deck list you play and how the game plays out. Normally, we don't change strategy half way unless some specific events occur telling things don't go as we expect. Here are some of such specific events.
+One way to view a macro decision in Hearthstone is to ask yourself **_'How do I usually win this match up?'_** and then correlate all your moves across multiple turns for this ultimate goal. In this section, I'll list all possible strategies I used for you to select. The strategy selection depends on the deck list you play and how the game plays out. Normally, we don't change strategy half way unless some specific events occur telling things don't go as we expect. Here are some of such specific events.
 
 1. You see some cards that aren't expected to be in the deck. Like Leper Gnome in what you thought to be mid range paladin or Baron Rivendare in Shaman.
-* Your opponent passes multiple turns without doing anything. This case means your opponent can be a weird combo deck like Velen Priest collecting 2 mind blast for surprise lethal. Or your opponent might be a mill deck. Or Combolock trying to assemble Faceless Void+Leeroy+Power Overwhelming combo
+* Your opponent passes multiple turns without doing anything. This case means your opponent can be a weird combo deck like Velen Priest collecting 2 mind blast for surprise lethal.
 * Your opponent go all in. Like your opponent swipe your face for no reason or dropping all minions from his hand without playing around mass AOE.
 
 ##### 1. Board Control + Hand Depletion
