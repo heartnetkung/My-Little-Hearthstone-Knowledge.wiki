@@ -23,34 +23,34 @@ Finally, the surprise card.
 
 ## Match ups
 - **Druid**
-  - Combo Druid
-  - Taunt Druid
+  - [Combo Druid]()
+  - [Taunt Druid]()
 - **Hunter**
-  - Face Hunter
-  - Mid Range Hunter
+  - [Face Hunter]()
+  - [Mid Range Hunter]()
 - **Mage**
-  - Tempo Mage
-  - Mech Mage
-  - Freeze Mage
-  - Giant Mage
+  - [Tempo Mage]()
+  - [Mech Mage]()
+  - [Freeze Mage]()
+  - [Giant Mage]()
 - **Paladin**
-  - Mid Range Paladin
-  - Aggro Paladin
+  - [Mid Range Paladin]()
+  - [Aggro Paladin]()
 - **Priest**
-  - Light Bomb Priest
-  - Shrink Meister Priest
-  - Prophet Velen Priest
+  - [Light Bomb Priest]()
+  - [Shrink Meister Priest]()
+  - [Prophet Velen Priest]()
 - **Rogue**
-  - Oil Rogue
-  - Mill Rogue
-  - Aggro Rogue
+  - [Oil Rogue]()
+  - [Mill Rogue]()
+  - [Aggro Rogue]()
 - **Shaman**
-  - Mech Bursty Shaman
-  - Control Shaman
+  - [Mech Bursty Shaman]()
+  - [Control Shaman]()
 - **Warlock**
-  - Zoo
-  - Handlock
-  - Malygos Warlock
+  - [Zoo]()
+  - [Handlock]()
+  - [Malygos Warlock]()
 - **Warrior**
-  - Grim Patron Warrior
-  - Control Warrior
+  - [Grim Patron Warrior]()
+  - [Control Warrior]()
