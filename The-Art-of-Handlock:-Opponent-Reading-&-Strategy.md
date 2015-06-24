@@ -50,7 +50,9 @@ Finally, the strategy and counter strategy (surprise card).
 
 ##### 3. Spotting Blank Turn
 
-##### 4. Playing Around Lethal
+##### 4. Figuring Out Opponent's Deck
+
+##### 5. Playing Around Lethal
 
 ## Deck Building
 
