@@ -44,6 +44,13 @@ Finally, the strategy and counter strategy (surprise card).
 ## General Winning Strategy
 
 ## Reading Your Opponent
+##### 1. How Good is My Opponent?
+
+##### 2. Reading Card Flow
+
+##### 3. Spotting Blank Turn
+
+##### 4. Playing Around Lethal
 
 ## Deck Building
 
