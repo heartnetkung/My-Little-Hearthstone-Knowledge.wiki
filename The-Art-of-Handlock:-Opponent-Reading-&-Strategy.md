@@ -21,11 +21,11 @@ Finally, the strategy and counter strategy (surprise card).
 
 ## General Mindset of a Handlock Player
 
-## Deck Building
-
 ## General Winning Strategy
 
 ## Reading Your Opponent
+
+## Deck Building
 
 ## Match ups
 - **Druid**
