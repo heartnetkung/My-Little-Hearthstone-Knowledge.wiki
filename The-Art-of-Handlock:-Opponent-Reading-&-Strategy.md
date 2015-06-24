@@ -47,6 +47,10 @@ Now that we mention many strategies in playing Handlock. There are also strategi
 
 ##### 6. Card Utilization
 
+## General Tips in Playing Handlock
+1. Don't coin + hero power
+* Don't silent your own watcher
+
 ## General Winning Strategy
 One way to view a macro decision in Hearthstone is to ask yourself **_'How do I usually win this match up?'_** and then correlate all your moves across multiple turns for this ultimate goal. In this section, I'll list all possible strategies I used for you to select. The strategy selection depends on the deck list you play and how the game plays out. Normally, we don't change strategy half way unless some specific events occur telling things don't go as we expect. Here are some of such specific events.
 
