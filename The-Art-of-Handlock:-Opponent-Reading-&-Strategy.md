@@ -56,7 +56,7 @@ One way to view a macro decision in Hearthstone is to ask yourself **_'How do I 
 
 ##### 1. Board Control + Hand Depletion
 _Example Match ups: Mid-range Paladin, Combo Druid_
-
+This strategy prioritize board control over face damage **always.** Even your giant must attack 1/1 silver hand recruit.
 
 ##### 2. Cards Counting
 
