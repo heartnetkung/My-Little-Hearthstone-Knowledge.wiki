@@ -19,7 +19,9 @@ Finally, the strategy and counter strategy (surprise card).
 
 ## Prerequisite
 
-## Many Variations of Handlock
+## General Mindset of a Handlock Player
+
+## Deck Building
 
 ## General Winning Strategy
 
