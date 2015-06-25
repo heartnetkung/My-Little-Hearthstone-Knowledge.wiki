@@ -50,7 +50,9 @@ Now that we mention many strategies in playing Handlock. There are also strategi
 ## General Tips & Common Mistakes
 1. Don't coin + hero power.
   - In the past, Handlocks usually do this if the starting hand is bad. This is not a good practice now in BRM because saving the coin to play with Emperor or Dr. Boom is usually better. 
-- Don't silent your own watcher unless it is for lethal.
+- Don't start the game with Ironbeak Owl silencing Ancient Watcher (perhaps unless you are sure you play against a Shaman control).
+  - This move usually mean Innervate + Chillwind Yeti for Druid. If you play Druid, you'll know that this move only works when you have the follow up curves. For Handlock, you'll never have any follow up. The most likely play you'll do on turn 4 and 5 would be tap pass. Not only that, GVG brought more early game cards to stop this aggression: Power Mace for Shaman, Glaivezooka and Quickshot for Hunter, CogHammer for Paladin. Other classes can already deal with this easily. And for priest, you ultimately prefer big Twilight Drake.
+  - This move also weakens Twilight Drake, Mountain Giant in long term. And if you play Voidcaller, you'll be less likely to get the big demon follow up.
 - Don't keep Mountain Giant in your mulligan against Aggro.
   - I always thought this is a common knowledge and was not going to include this in my guide (to not bore out legendary readers). However, I stumbled upon a Handlock guide recommending the opposite and even saw ThijsNL making this mistake in a tournament.
     - [Here is the mistake ThijsNL made and Rdu disagree and blame him for the loss.](https://youtu.be/1dN36mNMus8?t=41m47s)
@@ -60,6 +62,9 @@ Now that we mention many strategies in playing Handlock. There are also strategi
     - If you go second, you can tap on turn 2 or 3 and play a card before playing Mountain on turn 4. The best card you can play in this scenario is probably dark bomb to deal with 2/3 drop but then what if they play Leper Gnome or Flame Imp on turn 1? You cannot expect Aggro to have a bad early draw or your win rate will depend on luck. So this draw me to this conclusion. **_You may keep your Mountain in your mulligan only when you go second and have both mortal coin and dark bomb in your hand._**
 - If you have the coin and a 4-drop, keeping Emperor in your mulligan could be a good idea in some match up.
 - Keeping a Molten Giant in your mulligan could be a good idea in many match ups. Some match ups require that you need to have something to play in the early turns and other match ups don't.
+  - I get this idea from LifeCoach. He explained that in most match up your opponent will try to kill you at some point. So keeping Molten Giant increase the likelihood of having double Molten Giant when it happens.
+- If possible, try to play Molten before any Antique Healbots.
+  - I know sometimes it's not safe from lethal to do so but Molten is a big tempo swing mechanism for Handlock. And if you are behind and never get a tempo swing, how would you win the game?.
 
 ## General Winning Strategy
 One way to view a macro decision in Hearthstone is to ask yourself **_'How do I usually win this match up?'_** and then correlate all your moves across multiple turns for this ultimate goal. In this section, I'll list all possible strategies I used for you to select. The strategy selection depends on the deck list you play and how the game plays out. Normally, we don't change strategy half way unless some specific events occur telling things don't go as we expect. Here are some of such specific events.
