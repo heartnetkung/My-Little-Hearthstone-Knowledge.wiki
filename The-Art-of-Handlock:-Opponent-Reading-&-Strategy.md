@@ -82,7 +82,7 @@ One way to view a macro decision in Hearthstone is to ask yourself **_'How do I 
 * Your opponent playing Emperor Thaurissan with a lot of cards in hand and your opponent is a bursty deck like Rogue or Druid. You might want kill the Emperor and switch to Supreme Defense to deplete all his discounted cards first.
 
 ##### 1. Board Control + Hand Depletion
-_Example Match ups: Mid-range Paladin, Combo Druid, Control Shaman_
+_Example Match ups: Mid-range Paladin, Combo Druid, Control Shaman, Zoo_
 
 This strategy **always** prioritize board control over face damage. Even your giant must attack 1/1 silver hand recruit. The idea is that when your opponent runs out of hand/board you'll win 100% anyway, so don't take the risk. Who knows what could happen. 1/1 silver hand recruit might get Blessing of King and True Silver Champion for 8 damage surprise lethal or get Equality and trade with your giant. This strategy works against deck without multiple draw engine. One addition note about this strategy is to be careful in trading Piloted Shredder since it can deal heavy damage to giants (let's say 2 drops are typically 3-2 meaning 1 Shredder can deal 7 damage to giant). 
 
@@ -93,11 +93,14 @@ This strategy is about Handlock playing against control decks in which Handlock 
 
 This paragraph will be about forcing your opponent big AOE removals (Brawl/ Lightbomb/ Equality+AOE). There are minions that can force your opponent to immediately act. Such minions are Emperor Thaurissan, Ragnaros, Malganis. I'll call these minions **removal taunts**. Big AOE is one way you can lose these match ups if they caught multiple of your monsters at once. This way they can have enough removals for every of your monsters and win the fatigue war. Here is the mindset of your opponent. They'll use their single-target hard removals first and they'll use it on the first monsters they face and when they run out of options, you play your removal taunts. This way your opponent will be left with no option but to use their valuable AOE removal or if they don't have it, you'll get big advantage over the game. 
 
-To execute this plan, you play your monsters first and play it every turn. Always tap for more monsters. For Warrior, deny Shield Slam/ Execute as you do as well. If your opponent can kill it, play the next monsters. If your opponent can't, clear their board and **add the board until the sum of all minions attack in your board be around 12 (or 10 with Dark Bomb in your hand) and stop there.** The 12 number is so that you can immediately kill Ysera with your board. And of course, make sure the sum of 12 don't have 1-2 health. If your opponent use the big removal, drawn from top deck, (or you run out of monsters and tapping doesn't help) it's a green light. Play your spell taunt now. Beware Ironbeak Owl for Paladin as well.
+To execute this plan, you play your monsters first and play it every turn. Always tap for more monsters. For Warrior, deny Shield Slam/ Execute as you do as well. If your opponent can kill it, play the next monsters. If your opponent can't, clear their board and **add the board until the sum of all minions attack in your board be around 12 (or 10 with Dark Bomb in your hand) and stop there.** The 12 number is so that you have enough pressure and can immediately kill Ysera with your board. If your opponent use the big removal, drawn from top deck, (or you run out of monsters and tapping doesn't help) it's a green light. Play your spell taunt now. Beware Ironbeak Owl for Paladin as well.
 
 Another method of depleting big removals is using Lord Jaraxxus. Clear you opponent's board, set up a reliable taunt, hold a Shadow Flame and at least 4-5 other cards, and then unleash the Infernos. Shadow Flame is usually used for safety purpose since your opponent might go all in when he face the Lord of the Burning Legion.
 
 ##### 3. Taunt & Race
+_Example Match ups: Mech Mage, Face Hunter, Oil Rogue (sometimes)_
+
+Clear scary minions from their board first. Taunt up big minions and go face. Kill your opponent before they draw lethal. This strategy is used for decks that have direct face damage to kill you. When you are defending, try to taunt up before healing. But sometimes, if you see a slow start from your opponent and expect your opponent to save up lots of burst damage, you might heal first to prevent lethal. This strategy can be switched to Supreme Defense if you draw Lord Jaraxxus or Alextrasza (or Malganis if you think your opponent can't deal with it) depending on the flow of the game. 
 
 ##### 4. Clean Shot
 
