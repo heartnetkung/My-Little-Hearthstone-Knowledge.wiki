@@ -51,7 +51,7 @@ Now that we mention many strategies in playing Handlock. There are also strategi
 1. Don't coin + hero power.
   - In the past, Handlocks usually do this if the starting hand is bad. This is not a good practice now in BRM because saving the coin to play with Emperor or Dr. Boom is usually better. 
 - Don't start the game with Ironbeak Owl silencing Ancient Watcher (perhaps unless you are sure you play against a Shaman control).
-  - This move usually mean Innervate + Chillwind Yeti for Druid. If you play Druid, you'll know that this move only works when you have the follow up curves. For Handlock, you'll never have any follow up. The most likely play you'll do on turn 4 and 5 would be tap pass. Not only that, GVG brought more early game cards to stop this aggression: Power Mace for Shaman, Glaivezooka and Quickshot for Hunter, CogHammer for Paladin. Other classes can already deal with this easily. And for priest, you ultimately prefer big Twilight Drake.
+  - This move usually means Innervate + Chillwind Yeti for Druid. If you play Druid, you'll know that this move only works when you have the follow up curves. For Handlock, you'll never have any follow up. The most likely play you'll do on turn 4 and 5 would be tap pass. Not only that, GVG brought more early game cards to stop this aggression: Power Mace for Shaman, Glaivezooka and Quickshot for Hunter, CogHammer for Paladin. Other classes can already deal with this easily. And for priest, you ultimately prefer big Twilight Drake.
   - This move also weakens Twilight Drake, Mountain Giant in long term. And if you play Voidcaller, you'll be less likely to get the big demon follow up.
 - Don't keep Mountain Giant in your mulligan against Aggro.
   - I always thought this is a common knowledge and was not going to include this in my guide (to not bore out legendary readers). However, I stumbled upon a Handlock guide recommending the opposite and even saw ThijsNL making this mistake in a tournament.
@@ -108,6 +108,8 @@ This strategy **always** prioritize board control over face damage. Even your gi
 ##### 5. Figuring Out Opponent's Deck
 
 ##### 6. Playing Around Lethal
+
+##### 7. Do your opponent know your deck?
 
 ## Deck Building
 
