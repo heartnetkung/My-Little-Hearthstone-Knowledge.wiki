@@ -66,6 +66,11 @@ Now that we mention many strategies in playing Handlock. There are also strategi
   - I get this idea from LifeCoach. He explained that in most match up your opponent will try to kill you at some point. So keeping Molten Giant increase the likelihood of having double Molten Giant when it happens.
 - If possible, try to play Molten before any Antique Healbots.
   - I know sometimes it's not safe from lethal to do so but Molten is a big tempo swing mechanism for Handlock. And if you are behind and never get a tempo swing, how would you win the game?.
+- Always keep track of discounted cards affected by Emperor Thaurissan. 
+  - As a Handlock, 80% of the time you play defensive, avoiding lethal and looking to mass AOE. Emperor enables  ridiculously powerful lethal combo that's not possible otherwise. You need experience a lot to list all possible lethal with discounted cards. It is impossible to do so with 3 or more discounted cards. There are 2 ways I usually handle this situation. 
+    - The first way is to be patient and wait for your opponent to play out discounted cards because not all of them are used for lethal combo anyway. Be super defensive while you execute this strategy until your opponent has 1-2 discounted cards left. Ignore some hero power if you must. Now we can use our experience to list all possible lethal.
+    - The second way is to go YOLO hit face. And hope they cannot react to your pressure in time. And if they do so with minions, Shadow Flame them. I don't usually do this though but, you know, desperate move sometimes simply work.
+  - How I track the card is to remember the turn number where the Emperor is played. All the cards with number (appear in the tracker software) less than or equal to that is discounted. 
 
 ## General Winning Strategy
 One way to view a macro decision in Hearthstone is to ask yourself **_'How do I usually win this match up?'_** and then correlate all your moves across multiple turns for this ultimate goal. In this section, I'll list all possible strategies I used for you to select. The strategy selection depends on the deck list you play and how the game plays out. Normally, we don't change strategy half way unless some specific events occur telling things don't go as we expect. Here are some of such specific events.
@@ -80,7 +85,7 @@ _Example Match ups: Mid-range Paladin, Combo Druid, Control Shaman_
 
 This strategy **always** prioritize board control over face damage. Even your giant must attack 1/1 silver hand recruit. The idea is that when your opponent runs out of hand/board you'll win 100% anyway, so don't take the risk. Who knows what could happen. 1/1 silver hand recruit might get Blessing of King and True Silver Champion for 8 damage surprise lethal or get Equality and trade with your giant. This strategy works against deck without multiple draw engine. One addition note about this strategy is to be careful in trading Piloted Shredder since it can deal heavy damage to giants (let's say 2 drops are typically 3-2 meaning 1 Shredder can deal 7 damage to giant). 
 
-##### 2. Cards Counting
+##### 2. Counting Big Removals
 
 ##### 3. Taunt & Race
 
