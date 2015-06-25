@@ -71,6 +71,7 @@ Now that we mention many strategies in playing Handlock. There are also strategi
     - The first way is to be patient and wait for your opponent to play out discounted cards because not all of them are used for lethal combo anyway. Be super defensive while you execute this strategy until your opponent has 1-2 discounted cards left. Ignore some hero power if you must. Now we can use our experience to list all possible lethal to play around.
     - The second way is to go YOLO hit face. And hope they cannot react to your pressure in time. And if they do so with minions, Shadow Flame them. I don't usually do this though but, you know, desperate move sometimes simply work.
   - How I track the card is to remember the turn number where the Emperor is played. All the cards with number (appear in the tracker software) less than or equal to that is discounted. 
+  - Listing all the lethal combos for each class with 1-2 discounted cards (as mentioned above) is hard and require a lot of practice. _**Good luck practicing!**_
 
 ## General Winning Strategy
 One way to view a macro decision in Hearthstone is to ask yourself **_'How do I usually win this match up?'_** and then correlate all your moves across multiple turns for this ultimate goal. In this section, I'll list all possible strategies I used for you to select. The strategy selection depends on the deck list you play and how the game plays out. Normally, we don't change strategy half way unless some specific events occur telling things don't go as we expect. Here are some of such specific events.
