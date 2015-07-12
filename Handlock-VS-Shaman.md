@@ -1,0 +1,2 @@
+Mech Shaman
+Control Shaman
