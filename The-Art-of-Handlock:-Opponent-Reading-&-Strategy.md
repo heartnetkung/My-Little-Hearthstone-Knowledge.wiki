@@ -155,6 +155,4 @@ Clear scary minions from their board first. Taunt up big minions and go face. Ki
   - [Zoo]()
   - [Handlock]()
   - [Malygos Warlock]()
-- **Warrior**
-  - [Grim Patron Warrior]()
-  - [Control Warrior]()
+- **[Warrior](Handlock-VS-Warrior)**
