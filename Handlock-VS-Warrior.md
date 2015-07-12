@@ -1,6 +1,6 @@
 ### Grim Patron
-1. Win Rate 80-95%
-* Handlock is the best counter to Grim Patron deck
+1. Win Rate: 80-95%
+* Handlock is the best counter to Grim Patron deck.
 * Mulligan for Twilight Drake + Mountain Giant. You can keep HellFire or IronBeak Owl if you have them.
 * Your general game plan is to play big minions and overpower them. Always Have 2 good taunts to protect your face (one might get executed). HellFire when they play Grim Patron. Clear board to deny Battle Rage's value.
 * There are 2 general game plan for your opponent. 
