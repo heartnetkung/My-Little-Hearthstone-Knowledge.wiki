@@ -126,33 +126,12 @@ Clear scary minions from their board first. Taunt up big minions and go face. Ki
 ## Deck Building
 
 ## Match ups
-- **Druid**
-  - [Combo Druid]()
-  - [Taunt Druid]()
-- **Hunter**
-  - [Face Hunter]()
-  - [Mid Range Hunter]()
-- **Mage**
-  - [Tempo Mage]()
-  - [Mech Mage]()
-  - [Freeze Mage]()
-  - [Giant Mage]()
-- **Paladin**
-  - [Mid Range Paladin]()
-  - [Aggro Paladin]()
-- **Priest**
-  - [Light Bomb Priest]()
-  - [Shrink Meister Priest]()
-  - [Prophet Velen Priest]()
-- **Rogue**
-  - [Oil Rogue]()
-  - [Mill Rogue]()
-  - [Aggro Rogue]()
-- **Shaman**
-  - [Mech Bursty Shaman]()
-  - [Control Shaman]()
-- **Warlock**
-  - [Zoo]()
-  - [Handlock]()
-  - [Malygos Warlock]()
+- **[Druid](Handlock-VS-Druid)**
+- **[Hunter](Handlock-VS-Hunter)**
+- **[Mage](Handlock-VS-Mage)**
+- **[Paladin](Handlock-VS-Paladin)**
+- **[Priest](Handlock-VS-Priest)**
+- **[Rogue](Handlock-VS-Rogue)**
+- **[Shaman](Handlock-VS-Shaman)**
+- **[Warlock](Handlock-VS-Warlock)**
 - **[Warrior](Handlock-VS-Warrior)**
